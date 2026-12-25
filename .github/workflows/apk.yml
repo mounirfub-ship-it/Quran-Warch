@@ -25,7 +25,7 @@ jobs:
         run: |
           unzip -o *.zip -d www
           npm init -y
-          npm install @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7 @capacitor/filesystem@7 @capacitor/share@7
+          npm install @fontsource/noto-kufi-arabic@5 && mkdir -p www/fonts && cp node_modules/@fontsource/noto-kufi-arabic/files/*.woff2 www/fonts/
           echo '{"appId":"com.mounir.warsh","appName":"مصحف ورش","webDir":"www"}' > capacitor.config.json
           npx cap add android
           RES=android/app/src/main/res
